@@ -1,5 +1,5 @@
 context:
-  version: "4.28.0"
+  version: "4.28.1"
 
 package:
   name: gh-dash
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/dlvhdr/gh-dash/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: e3be283917ee16c937c2669f1bc50a484e4151b36e869e5f96e8686c341a3941
+    sha256: 232ce55dfa8bfa4b5c164da48ead18862cce88788df2cec9e90817b37198ce31
     target_directory: src
   - if: win
     then:
